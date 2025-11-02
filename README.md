@@ -2,7 +2,9 @@ English | [Русский](https://github.com/Bs0Dd/DKLKM85C/blob/master/README_
 
 # Elektronika MK 85C DKL KeyMaker
 
-![DKLKM85C](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/DKLKM85C.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/DKLKM85C.png" alt="DKLKM85C" />
+</p>
 
 Program for generating long-term keys (DKL)
 for use with the portable encrypter Elektronika MK 85C ("Ancript").
@@ -21,9 +23,9 @@ You only need to enter 100 characters of the key in the window that appears.
 The resulting DKL can be copied to the clipboard ("Copy") or the key field
 can be cleared ("Clear").
 
-The current unofficial manual (Russian) for using MK 85C can be [found here](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/AZIMUT.PDF).
+The current unofficial manual (Russian) for using MK 85C can be [found here](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/AZIMUT.pdf).
 
 ---
 
-2024, 2025 © Developed by TEID-Soft
-2024       © Algorithm reversing by [kaseiiro] (https://github.com/kaseiiro/mk85)
+2024, 2025 © Developed by TEID-Soft  
+2024       © Algorithm reversing by [kaseiiro](https://github.com/kaseiiro/mk85)

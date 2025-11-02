@@ -2,7 +2,9 @@
 
 # Elektronika MK 85C DKL KeyMaker
 
-![DKLKM85C](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/DKLKM85C.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/DKLKM85C.png" alt="DKLKM85C" />
+</p>
 
 Программа для генерации долговременных ключей (ДКЛ)
 для использования с портативным шифратором Электроника МК 85С ("Анкрипт").
@@ -20,9 +22,9 @@
 Полученный ДКЛ можно скопировать в буфер обмена ("Copy") или очистить поле
 ключа ("Clear").
 
-Актуальное неофициальное руководство по использованию МК 85С можно [найти здесь](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/AZIMUT.PDF).
+Актуальное неофициальное руководство по использованию МК 85С можно [найти здесь](https://raw.githubusercontent.com/Bs0Dd/DKLKM85C/master/AZIMUT.pdf).
 
 ---
 
-2024, 2025 © Разработано TEID-Soft
-2024       © Реверсинг алгоритма от [kaseiiro] (https://github.com/kaseiiro/mk85)
+2024, 2025 © Разработано TEID-Soft  
+2024       © Реверсинг алгоритма от [kaseiiro](https://github.com/kaseiiro/mk85)
