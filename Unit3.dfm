@@ -6,10 +6,10 @@ object Form3: TForm3
   ClientHeight = 473
   ClientWidth = 592
   Color = clBtnFace
-  Constraints.MaxHeight = 500
-  Constraints.MaxWidth = 600
-  Constraints.MinHeight = 500
-  Constraints.MinWidth = 600
+  Constraints.MaxHeight = 550
+  Constraints.MaxWidth = 650
+  Constraints.MinHeight = 473
+  Constraints.MinWidth = 592
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -11

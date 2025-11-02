@@ -59,6 +59,10 @@ begin
     //SetLength(key, 50);
     //Form3.ShowModal;
 
+    // Direct DFM declaration adds a stupid CRLF at the end, I dont need it!
+    Form1.Memo1.Text := 'Click "Generate!" button to get a new LTK/DKL key'+
+       #13+#10+'or click "Custom" button to get a checksum for your own key.';
+
     edis[1] := Form2.Edit1;
     edis[2] := Form2.Edit2;
     edis[3] := Form2.Edit3;

@@ -1,4 +1,4 @@
-DKLKM85C 1.2 - Elektronika MK 85C DKL KeyMaker
+DKLKM85C 1.4 - Elektronika MK 85C DKL KeyMaker
 -----------------------------
 
 Программа для генерации долговременных ключей (ДКЛ)
@@ -42,5 +42,5 @@ The current unofficial manual for using MK 85C can be downloaded from
 the link (Russian): http://mk.bs0dd.net/mk85c/AZIMUT.pdf
 -----------------------------
 
-2024 (c) TEID-Soft
-2024 (c) kaseiiro, реверсинг алгоритма / algorithm reversing
+2024, 2025 (c) TEID-Soft
+2024       (c) kaseiiro, реверсинг алгоритма / algorithm reversing

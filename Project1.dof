@@ -113,7 +113,7 @@ RootDir=
 IncludeVerInfo=1
 AutoIncBuild=0
 MajorVer=1
-MinorVer=0
+MinorVer=4
 Release=0
 Build=0
 Debug=0
@@ -126,13 +126,13 @@ CodePage=1252
 [Version Info Keys]
 CompanyName=TEID-Soft
 FileDescription=Elektronika MK 85C DKL KeyMaker
-FileVersion=1.0.0.0
+FileVersion=1.4.0.0
 InternalName=
-LegalCopyright=2024 © TEID-Soft
+LegalCopyright=2024, 2025 © TEID-Soft
 LegalTrademarks=
 OriginalFilename=
 ProductName=DKLKM85C
-ProductVersion=1.0.0.0
+ProductVersion=1.4.0.0
 Comments=
 [HistoryLists\hlUnitAliases]
 Count=1

@@ -1,10 +1,7 @@
 program Project1;
 
 
-
-
-
-
+{$R 'Manifest.res' 'Manifest.rc'}
 
 uses
   Forms,

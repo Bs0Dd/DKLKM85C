@@ -3,12 +3,12 @@ object Form1: TForm1
   Top = 356
   BorderIcons = [biSystemMenu, biMinimize]
   BorderStyle = bsSingle
-  Caption = 'DKLKM85C 1.2'
+  Caption = 'DKLKM85C 1.4'
   ClientHeight = 190
   ClientWidth = 390
   Color = clBtnFace
-  Constraints.MaxHeight = 217
-  Constraints.MaxWidth = 398
+  Constraints.MaxHeight = 250
+  Constraints.MaxWidth = 450
   Constraints.MinHeight = 190
   Constraints.MinWidth = 390
   Font.Charset = DEFAULT_CHARSET
@@ -39,11 +39,11 @@ object Form1: TForm1
     ParentFont = False
   end
   object Label2: TLabel
-    Left = 145
+    Left = 128
     Top = 168
-    Width = 100
+    Width = 134
     Height = 16
-    Caption = '2024 '#169' TEID-Soft'
+    Caption = '2024, 2025 '#169' TEID-Soft'
     Color = clBtnFace
     Font.Charset = ANSI_CHARSET
     Font.Color = clWindowText
@@ -137,9 +137,6 @@ object Form1: TForm1
     Top = 72
     Width = 376
     Height = 40
-    Lines.Strings = (
-      'Click "Generate!" button to get a new LTK/DKL key'
-      'or click "Custom" button to get a checksum for your own key.')
     ReadOnly = True
     TabOrder = 3
   end
@@ -149,7 +146,7 @@ object Form1: TForm1
     Width = 47
     Height = 26
     Caption = 'Copy'
-    TabOrder = 0
+    TabOrder = 4
     OnClick = Button1Click
   end
   object Button2: TButton
@@ -158,7 +155,7 @@ object Form1: TForm1
     Width = 40
     Height = 26
     Caption = 'Clear'
-    TabOrder = 1
+    TabOrder = 2
     OnClick = Button2Click
   end
   object Button3: TButton
@@ -167,7 +164,7 @@ object Form1: TForm1
     Width = 85
     Height = 26
     Caption = 'Generate!'
-    TabOrder = 2
+    TabOrder = 0
     OnClick = Button3Click
   end
   object Button4: TButton
@@ -176,7 +173,7 @@ object Form1: TForm1
     Width = 65
     Height = 26
     Caption = 'Custom'
-    TabOrder = 4
+    TabOrder = 1
     OnClick = Button4Click
   end
 end

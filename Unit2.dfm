@@ -1,16 +1,16 @@
 object Form2: TForm2
-  Left = 414
-  Top = 446
+  Left = 1338
+  Top = 385
   BorderIcons = [biSystemMenu, biMinimize]
   BorderStyle = bsDialog
   Caption = 'Set LTK for checksum'
   ClientHeight = 183
   ClientWidth = 302
   Color = clBtnFace
-  Constraints.MaxHeight = 210
-  Constraints.MaxWidth = 310
-  Constraints.MinHeight = 210
-  Constraints.MinWidth = 310
+  Constraints.MaxHeight = 300
+  Constraints.MaxWidth = 350
+  Constraints.MinHeight = 183
+  Constraints.MinWidth = 302
   Font.Charset = DEFAULT_CHARSET
   Font.Color = clWindowText
   Font.Height = -11
